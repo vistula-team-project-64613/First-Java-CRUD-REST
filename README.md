@@ -51,7 +51,9 @@ curl -i -X POST "$base/api/customers" -H 'Content-Type: application/json' \
 
 Save screenshots in `doc/` showing the running UI, successful GET, POST, PUT and DELETE requests, filtering, a 400 or 404 response, and the statistics response after merging the partner contribution.
 
-## Collaboration
 
-- Incoming statistics PR link pending merge.
-- Outgoing statistics PR link pending merge.
+## Team Collaboration
+
+- [Partner's merged PR — Student ID 74026](https://github.com/vistula-team-project-64613/First-Java-CRUD-REST/pull/1)
+- [My merged PR — Student ID 64613](https://github.com/okavsar9-boop/First-Java-CRUD-REST/pull/1)
+- [Statistics endpoint test screenshot](doc/06-statistics.webp)
